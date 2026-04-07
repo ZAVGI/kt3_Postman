@@ -1,0 +1,22 @@
+Collection: Диплом_API_Иванов
+
+GET /posts
+  ✓ Status code is 200
+  ✓ Response is an array with at least 1 item
+
+GET /posts/1
+  ✓ Status code is 200
+  ✓ Post has expected fields
+
+POST /posts
+  ✓ Status code is 201
+  ✓ Created resource contains title
+
+PUT /posts/1
+  ✓ Status code is 200
+  ✓ Resource is updated in response
+
+DELETE /posts/1
+  ✓ Status code is 200
+
+Summary: 9/9 tests passed
